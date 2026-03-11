@@ -1,0 +1,19 @@
+{
+  "name": "radix-native-ui",
+  "description": "Generate React Native and Expo UI using Radix Native UI primitives and components.",
+  "author": "Copy Labs",
+  "repository": "https://github.com/Copy-Labs/radix-native-ui",
+  "homepage": "https://copylabs.mintlify.app",
+  "tags": [
+    "react-native",
+    "expo",
+    "mobile-ui",
+    "ui-framework"
+  ],
+  "agentCompatibility": [
+    "claude-code",
+    "cursor",
+    "codex",
+    "vercel-ai"
+  ]
+}
